@@ -43,6 +43,12 @@ Treat it as a continuously evolving digital identity platform. Work as a creativ
 5. Update `_project/STATUS.md` and add a concise entry to `_project/CHANGELOG.md` describing what changed, why, validation, and publication status.
 6. Report the result and a concise changelog. Distinguish local changes, commits, pushes, and verified deployments.
 
+## Run → Push → Deploy
+
+- The owner authorizes normal development, commits, pushes, and GitHub Pages releases for this project. Ship independently useful changes in small batches.
+- Run the production build and existing required checks before publishing through the normal production branch. Follow branch protection and required CI. Verify the build and Pages deployment, then check the affected live URLs. Fix and republish recoverable issues.
+- Continue independent work while resolving any new personal facts or private material, substantive CV changes, paid services, or missing access that requires the owner’s input. Preserve public routes, approved assets, and the original public CV.
+
 ## Xiaohongshu MCP usage rules
 
 - When a task explicitly requests Xiaohongshu, RedNote, 小红书, 小红书笔记 or Xiaohongshu research, use the `xiaohongshu` MCP server.

@@ -1,0 +1,45 @@
+directions:
+  - title: Commerce & Operations
+    summary: Launching an Amazon store and coordinating an international programme at HKU.
+    links:
+      - [Cross-border e-commerce, /projects/ecommerce-brand/]
+      - [HKU Academy, /projects/hku-academy/]
+  - title: Health & Research
+    summary: Planning community eye-health outreach and developing recommendations in an international health sciences team.
+    links:
+      - [Orbis Glaucoma, /projects/orbis-glaucoma/]
+      - [U21 Health Sciences, /projects/u21-ipe/]
+  - title: Digital & Creative
+    summary: Building this portfolio and carrying an interest in cinema, images and language into public-facing work.
+    links:
+      - [Digital identity, /projects/digital-system/]
+      - [Photography, /photography/]
+selected:
+  - title: Cross-border e-commerce
+    role: Founder
+    outcome: Researched products, registered the brand and launched an Amazon store for North America.
+    steps: [Market research, Product selection, Store launch, Performance review]
+    url: /projects/ecommerce-brand/
+  - title: Orbis Glaucoma
+    role: Group Leader
+    outcome: Helped plan community outreach documented through a campus booth, print materials and a demonstration.
+    image: orbis
+    small_width: 640
+    width: 900
+    height: 1600
+    alt: The glaucoma awareness booth at HKU
+    url: /projects/orbis-glaucoma/
+  - title: HKU Academy
+    role: Intern · HKU Admissions Office
+    outcome: Supported admissions records and participant coordination for an international programme.
+    steps: [Applications, Record checks, Participant communication, Programme logistics]
+    url: /projects/hku-academy/
+  - title: China–Latin American Literature Roundtable
+    role: Invited Roundtable Speaker
+    outcome: Delivered a keynote on Sino-Latin American literary exchange and joined the roundtable discussion.
+    image: portrait
+    small_width: 640
+    width: 1065
+    height: 1600
+    alt: Zeyi Li at the China–Latin America Literature Salon
+    url: /projects/public-speaking/

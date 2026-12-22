@@ -77,15 +77,18 @@ if (ROOT / 'site/_data/cv.json').exists():
     errors.append('Retired generated-CV data is still active')
 
 home = (SITE / 'index.html').read_text()
-for marker in ('data-profile-hero', 'data-unfold', 'data-stack-deck', 'data-work-showcase', 'headshot-original.jpg'):
+for marker in ('data-profile-hero', 'data-unfold', 'id="selected-work"', 'headshot-original.jpg', 'brand-intro-skip'):
     if marker not in home: errors.append(f'Homepage experience missing: {marker}')
 if '/assets/img/speaking-1280.webp' in home:
     errors.append('Rejected activity photograph is still on the homepage')
+for destination in ('#selected-work', '/cv/', '/contact/', '/projects/ecommerce-brand/', '/projects/hku-academy/', '/projects/orbis-glaucoma/'):
+    if destination not in pages[SITE / 'index.html'].links:
+        errors.append(f'Missing homepage shortcut: {destination}')
 profile = json.loads((ROOT / 'site/_data/home_profile.json').read_text())
 portrait = SITE / profile['portrait']['website_asset'].lstrip('/')
 if hashlib.sha256(portrait.read_bytes()).hexdigest() != profile['portrait']['sha256']:
     errors.append('Approved portrait differs from its original')
-for page_id in ['connection-0','connection-1','connection-2','connection-3','featured-0','featured-1','featured-2']:
+for page_id in ['connection-0','connection-1','connection-2','connection-3','my-story','selected-work']:
     if page_id not in pages[SITE / 'index.html'].ids: errors.append(f'Missing homepage panel {page_id}')
 
 for required in ('assets/js/navigation.js', 'assets/js/explore.js', 'assets/css/product.css', 'writing/health-information/index.html', 'writing/languages-and-context/index.html', 'writing/execution-and-commerce/index.html'):

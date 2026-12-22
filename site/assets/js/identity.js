@@ -19,19 +19,62 @@
   }
 
   const dialog = document.querySelector('.lightbox');
-  let opener;
-  if (typeof dialog.showModal === 'function') {
-    document.querySelectorAll('[data-lightbox]').forEach(link => link.addEventListener('click', e => {
-      e.preventDefault(); opener = link;
-      dialog.querySelector('.lightbox-image').src = link.href;
-      dialog.querySelector('.lightbox-image').alt = link.querySelector('img').alt;
-      dialog.querySelector('#lightbox-title').textContent = link.dataset.title;
-      dialog.querySelector('.lightbox-caption').textContent = link.dataset.caption;
-      dialog.showModal(); document.body.classList.add('modal-open');
+  if (typeof dialog?.showModal === 'function') {
+    const image = dialog.querySelector('.lightbox-image');
+    const title = dialog.querySelector('#lightbox-title');
+    const caption = dialog.querySelector('.lightbox-caption');
+    const steps = dialog.querySelector('.lightbox-steps');
+    const count = dialog.querySelector('[data-photo-count]');
+    const close = dialog.querySelector('.lightbox-close');
+    let opener, links, index;
+
+    function show(position) {
+      index = (position + links.length) % links.length;
+      const link = links[index];
+      image.src = link.href;
+      image.alt = link.querySelector('img').alt;
+      title.textContent = link.dataset.title;
+      caption.textContent = link.dataset.caption;
+      count.textContent = `${index + 1} of ${links.length}`;
+    }
+
+    document.querySelectorAll('[data-lightbox]').forEach(link => link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      opener = link;
+      const deck = link.closest('[data-journal-deck]');
+      const gallery = link.closest('.gallery');
+      if (deck) {
+        const active = link.closest('[data-journal-story]');
+        const topic = deck.parentElement.querySelector('[data-journal-filter][aria-pressed="true"]').dataset.journalFilter;
+        links = [...deck.querySelectorAll('[data-journal-story]')].filter(story => topic === 'all' || story.dataset.storyTopic === active.dataset.storyTopic)
+          .map(story => story.querySelector('[data-lightbox]'));
+      } else {
+        links = gallery ? [...gallery.querySelectorAll('[data-lightbox]')] : [link];
+      }
+      show(links.indexOf(link));
+      steps.hidden = links.length < 2;
+      dialog.showModal();
+      document.body.classList.add('modal-open');
     }));
-    dialog.querySelector('.lightbox-close').addEventListener('click', () => dialog.close());
-    dialog.addEventListener('click', e => { if (e.target === dialog) { const r = dialog.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dialog.close(); } });
-    dialog.addEventListener('close', () => { document.body.classList.remove('modal-open'); opener?.focus(); });
+    close.addEventListener('click', () => dialog.close());
+    dialog.querySelector('[data-photo-prev]').addEventListener('click', () => show(index - 1));
+    dialog.querySelector('[data-photo-next]').addEventListener('click', () => show(index + 1));
+    dialog.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        show(index + (event.key === 'ArrowRight' ? 1 : -1));
+      }
+    });
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const rect = dialog.getBoundingClientRect();
+      if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
+    });
+    dialog.addEventListener('close', () => {
+      document.body.classList.remove('modal-open');
+      opener?.focus();
+    });
   }
 
   const reveals = [...document.querySelectorAll('[data-reveal]')];

@@ -3,6 +3,12 @@
 Record substantive updates newest first. Use dates in Asia/Hong_Kong.
 For each update, include the reason, affected files, validation results, and publication status.
 
+## 2026-12-23 — Portfolio 2.0 recruitment and photography
+
+Brought the CV, Contact and case links into the first screen and added three career directions and four scannable cases. Kept the approved portrait and LEO animation, with repeat visits going directly to the page. Fixed the Visual Story Browser grid sizing and extended filtered navigation, touch, and the photo dialog. Recorded the owner’s Run → Push → Deploy policy in AGENTS.md.
+
+Production build, existing CV/link/content checks and Chrome desktop/mobile-emulated checks passed. First batch prepared for normal Pages publication.
+
 ## 2026-11-13 — Move the opening wordmark into the live header
 
 Reason: extend the local LEO motion study into a short opening that physically becomes the navigation logo. Compared a separated letter assembly with a compact symbol unfolding into LEO. Chose the symbol because its existing geometry can assemble, expand and dock as a single object. Rechecked the Anthropic roadshow header in Chrome. Its scroll transition informed the shared letter geometry and easing, while the opening sequence is original to the portfolio.

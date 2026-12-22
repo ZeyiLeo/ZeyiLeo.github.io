@@ -16,8 +16,8 @@
       try {
         if (!replay) {
           const key = 'leo-brand-intro';
-          const seen = sessionStorage.getItem(key);
-          sessionStorage.setItem(key, 'seen');
+          const seen = localStorage.getItem(key);
+          localStorage.setItem(key, 'seen');
           const fromSite = document.referrer && new URL(document.referrer).origin === location.origin;
           const historyEntry = performance.getEntriesByType('navigation')[0]?.type === 'back_forward';
           if (seen || fromSite || historyEntry) return;
@@ -70,6 +70,12 @@
       <div class="footer-bottom"><span>Copyright © {{ 'now' | date: '%Y' }} Zeyi Li.</span><a href="{{ '/contact/' | relative_url }}">Contact</a><span>Hong Kong</span></div>
     </div>
   </footer>
-  <dialog class="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-bar"><p id="lightbox-title">Photograph</p><button class="lightbox-close" aria-label="Close photograph">Close</button></div><img class="lightbox-image" alt=""><p class="lightbox-caption"></p></dialog>
+  <dialog class="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-bar"><p id="lightbox-title">Photograph</p><button type="button" autofocus class="lightbox-close" aria-label="Close photograph">Close</button></div><img class="lightbox-image" alt=""><p class="lightbox-caption"></p>
+    <div class="lightbox-steps" hidden>
+      <button type="button" data-photo-prev aria-label="Previous photograph">‹</button>
+      <span data-photo-count role="status"></span>
+      <button type="button" data-photo-next aria-label="Next photograph">›</button>
+    </div>
+  </dialog>
 </body>
 </html>
