@@ -1,5 +1,6 @@
 ---
 layout: reading
+noindex: true
 title: After the store goes live
 topic: Business & execution
 permalink: /writing/execution-and-commerce/

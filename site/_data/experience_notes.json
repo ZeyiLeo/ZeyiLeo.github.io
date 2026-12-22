@@ -8,18 +8,20 @@
       "The title HKUMed Bachelor ’29 is used consistently across this site. Interests in global health and AI appear as interests to explore alongside that education, rather than as additional qualifications or a separate research appointment."
     ],
     "url": "/about/#current-background",
-    "link": "Read the current background"
+    "link": "Read the current background",
+    "summary": "My studies at HKUMed provide the background for my interest in global health and communication."
   },
   {
     "key": "Cross-border E-commerce",
     "id": "independent-commerce",
-    "topics": "business technology",
+    "topics": "business technology leadership",
     "notes": [
       "This role combines a completed launch with continuing operational work. Brand and trademark work, product selection and store entry are milestones. Sales, traffic, conversion and feedback analysis describe the ongoing attention an operating store requires.",
       "The founder role began in January 2025, while the marketing and shipping assistant role continued until September 2025. Their dates overlap; they should not be read as consecutive positions in a single company. The case treats independent venture responsibilities separately from the support role below."
     ],
     "url": "/projects/ecommerce-brand/",
-    "link": "Open the venture case"
+    "link": "Open the venture case",
+    "summary": "Registered the brand and launched an Amazon store for North America, then used traffic, conversion and feedback to guide operations."
   },
   {
     "key": "HKU Admissions Office",
@@ -30,7 +32,8 @@
       "Data reconciliation and identifying discrepancies add a particular kind of analytical responsibility to the entry. They concern whether the information used for programme work is consistent and actionable. The case explains these task types without exposing student records or internal administrative material."
     ],
     "url": "/projects/hku-academy/",
-    "link": "See the programme responsibilities"
+    "link": "See the programme responsibilities",
+    "summary": "Supported international students through applications and onboarding, and reconciled admissions data for programme staff."
   },
   {
     "key": "Amazon.com & International Trade Company",
@@ -41,29 +44,32 @@
       "Store-data analysis connects the visible advertising work with decisions about strategy and cost. International shipping coordination connects an order with the practical workflows around fulfilment. This entry provides the supporting-role context for the independent venture, while preserving the distinct dates and role descriptions."
     ],
     "url": "/writing/execution-and-commerce/",
-    "link": "Read the execution draft"
+    "link": "Read the execution draft",
+    "summary": "Worked with both advertising performance and fulfilment, including Amazon content, inventory and international shipping."
   },
   {
     "key": "U21 Health Sciences Group International Programme 2026",
     "id": "u21-programme",
-    "topics": "healthcare communication",
+    "topics": "healthcare communication leadership research",
     "notes": [
       "The programme context was multidisciplinary and international. Research, stakeholder engagement and cross-cultural teamwork formed part of the documented contribution, followed by presentations to an academic audience.",
       "The Group Leader role is shown alongside those activities so that the title remains connected to actual work. The case distinguishes the development of a shared response from the later presentation of recommendations, giving visitors a clearer route through a project that has no public photo set on this site."
     ],
     "url": "/projects/u21-ipe/",
-    "link": "Explore the collaboration case"
+    "link": "Explore the collaboration case",
+    "summary": "Worked with a multidisciplinary international team that presented evidence-based recommendations to an academic audience."
   },
   {
     "key": "Orbis Vision Leader Program 2025/26",
     "id": "orbis-programme",
-    "topics": "healthcare communication",
+    "topics": "healthcare communication leadership",
     "notes": [
       "The outreach setting involved public-health and charity work. Community outreach planning is the recorded responsibility; the portfolio adds visual context through the booth, printed materials and demonstration associated with the project.",
       "Those materials create three useful views of an activity: the setting in which people encounter the subject, the information they can inspect and an activity that can support explanation. The visual story lets visitors compare the formats without treating them as identical evidence."
     ],
     "url": "/projects/orbis-glaucoma/",
-    "link": "Explore the outreach material"
+    "link": "Explore the outreach material",
+    "summary": "Worked with the team on community outreach planning for an eye-health campaign documented at HKU."
   },
   {
     "key": "Hong Kong International Nursing Forum & HKU School of Nursing 30th Anniversary",
@@ -74,7 +80,8 @@
       "Coordination with senior alumni belongs to the supplied role description. The group photograph in the journal adds a view of the gathering, while the case keeps the speaking role and event-support work separately understandable."
     ],
     "url": "/projects/nursing-forum/",
-    "link": "Read the event case"
+    "link": "Read the event case",
+    "summary": "Hosted the opening dinner and helped coordinate reception and events on site."
   },
   {
     "key": "China-Latin American Literature Roundtable Dialogue",
@@ -85,7 +92,8 @@
       "This event is also a useful point of contact with the earlier creative interests described in About. The timeline records the invited role and date, while the new essay considers a broader question about language and context."
     ],
     "url": "/projects/public-speaking/",
-    "link": "Explore the speaking contribution"
+    "link": "Explore the speaking contribution",
+    "summary": "Delivered a keynote on Sino-Latin American literary exchange and joined the roundtable discussion."
   },
   {
     "key": "Pros and cons of social media",
@@ -95,6 +103,7 @@
       "The title and date are retained exactly as requested from the original CV. This entry remains a bibliographic record. It is not combined with the new drafts or given a newly inferred article link."
     ],
     "url": "/writing/",
-    "link": "See the separate writing records"
+    "link": "See the separate writing records",
+    "summary": "The article is listed in the published CV under Global Times."
   }
 ]

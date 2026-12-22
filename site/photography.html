@@ -2,6 +2,8 @@
 title: Photography
 description: "Browse visual stories and photographs from Zeyi Li’s public portfolio."
 permalink: /photography/
+social_image: /assets/img/forum-1280.webp
+social_alt: A group moment at the Hong Kong International Nursing Forum
 ---
 <header class="page-intro"><p class="eyebrow">Photography & context</p><h1>A frame.<br>A wider story.</h1><p class="intro-text">Explore a photograph, the setting around it and the work it connects to.</p></header>
 <div class="topic-intro"><p>A photograph can show a place, an object or a moment of expression. The writing beside it does a different job: it identifies what can be established about the activity and points to the related work. These visual stories use the existing approved collection, without adding imagined conversations or assigning unknown people, dates and credits to an image.</p></div>
@@ -14,11 +16,12 @@ permalink: /photography/
   </div>
   <div data-journal-deck>
     {% for story in site.data.journal_stories %}
+    {% assign thumb = site.data.photos | where: 'image', story.image | first %}
     {% assign image = '/assets/img/' | append: story.image | append: '-1280.webp' | relative_url %}
     <article class="journal-stage" id="{{ story.id }}" data-journal-story data-story-topic="{{ story.topic }}">
       <figure class="journal-image">
         <a class="photo-link" data-lightbox data-title="{{ story.title | escape }}" data-caption="{{ story.alt | escape }}" href="{{ image }}" aria-label="Enlarge {{ story.title | escape }}">
-          <img src="{{ image }}" alt="{{ story.alt | escape }}" width="1280" height="960" loading="lazy">
+          <img src="{{ image }}"{% if thumb %} srcset="{{ '/assets/img/' | append: story.image | append: '-640.webp' | relative_url }} {{ thumb.width }}w, {{ image }} {{ thumb.full_width }}w" sizes="(max-width: 767px) calc(100vw - 40px), 570px" width="{{ thumb.width }}" height="{{ thumb.height }}"{% endif %} alt="{{ story.alt | escape }}" loading="lazy">
         </a>
       </figure>
       <div class="journal-story-copy">

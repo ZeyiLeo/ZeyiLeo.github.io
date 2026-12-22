@@ -3,6 +3,12 @@
 Record substantive updates newest first. Use dates in Asia/Hong_Kong.
 For each update, include the reason, affected files, validation results, and publication status.
 
+## 2026-12-23 — Complete Portfolio 2.0 editorial and usability update
+
+Refocused all seven cases around contribution, decisions and evidence. Clarified the scope of existing commerce metrics, with the original reporting window currently unspecified. Improved the timeline, About, Journal, link previews and photo delivery. Retained draft URLs with noindex, kept the approved CV binary, and added the public CV revision date and a direct open action in the full reader.
+
+The 32-page build and checker, JavaScript syntax, and desktop/mobile-emulated route and interaction checks passed. Prepared final Pages release, with live verification pending.
+
 ## 2026-12-23 — Launch The Lab
 
 Added two browser-only prototypes, a dated public-source research note on Shenzhen–Hong Kong healthcare navigation, and a creative field note about the LEO animation. Added a persistent CV link on mobile and integrated The Lab into the homepage and navigation. Both prototypes passed desktop and mobile-emulated checks, the original PDF download matched its approved hash, and the 32-page production build and checker passed. Batch prepared for normal Pages publication.

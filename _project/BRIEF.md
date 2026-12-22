@@ -3,6 +3,10 @@
 Established: 2026-11-05 (Asia/Hong_Kong).
 Authority: the owner's project instructions supplied on this date. Later owner instructions supersede this brief.
 
+## Portfolio 2.0 — 2026-12-23
+
+The owner authorizes the Run → Push → Deploy workflow in AGENTS.md. The homepage offers direct CV, contact, and case-study access, with three career directions. The timeline, About, amplified visual journal, and The Lab offer deeper reading and exploration. Maintain the cinematic LEO wordmark, approved original portrait, public identity and factual sources. Keep the public original CV and private application materials separate. Use publicly approved material in all case studies and clearly mark synthetic or exploratory work.
+
 ## Purpose
 
 Develop and maintain a lasting personal website at https://zeyileo.github.io/ that can evolve with Zeyi's education, professional work, creative practice, and interests.

@@ -1,5 +1,6 @@
 ---
 layout: reading
+noindex: true
 title: A message someone can use
 topic: Healthcare & communication
 permalink: /writing/health-information/

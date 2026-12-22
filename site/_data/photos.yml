@@ -1,29 +1,35 @@
 - image: speaking
+  full_width: 1280
   width: 640
   height: 427
   title: A conversation in progress
   caption: A speaking moment at a literary event.
 - image: orbis
+  full_width: 900
   width: 640
   height: 1138
   title: Where ideas meet people
   caption: An Orbis glaucoma awareness booth at HKU.
 - image: outreach
+  full_width: 900
   width: 640
   height: 1137
   title: A shared starting point
   caption: Student outreach at HKU.
 - image: portrait
+  full_width: 1065
   width: 640
   height: 962
   title: Between conversations
   caption: A portrait at the China–Latin America Literature Salon.
 - image: forum
+  full_width: 1280
   width: 640
   height: 360
   title: In good company
   caption: A group moment at the Hong Kong International Nursing Forum.
 - image: stage
+  full_width: 810
   width: 640
   height: 1138
   title: Finding a voice

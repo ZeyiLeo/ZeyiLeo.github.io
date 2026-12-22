@@ -11,47 +11,31 @@ art_type: "Commerce."
 image: null
 image_alt: null
 image_caption: "Photograph retained from the existing public portfolio."
+experience_id: independent-commerce
 ---
 
-## From brand to operation
+## The problem
 
-Since January 2025, I have worked on a cross-border e-commerce business serving the North American market. My work covers brand building, USPTO trademark registration, market research, product selection, and the launch of an Amazon store.
+Launching an Amazon store for North America meant deciding what to sell, establishing a brand and working out what to monitor once orders began.
 
-## The operating loop
+## My contribution
 
-I monitor sales, traffic, and conversion data to inform business decisions. Promotional content, store-page design, and feedback analysis form part of the same operating process.
+I researched the market, selected products, registered the trademark with the USPTO, and independently planned and launched the store. I continued to review sales, traffic, conversions and customer feedback, alongside work on promotional content and the store page.
 
-Selected operating metrics include **ACoS below 30%** and **TACoS up to 21%**.
+## Process and decisions
 
-## What connects
+**Product and positioning.** Research and product selection came before choosing the offer and building the store. Trademark registration established the brand identity used for launch.
 
-The work combines communication with execution: positioning a product, understanding its audience, coordinating operations, and using data to revise the approach.
+**Advertising and the store page.** Traffic and conversion answer different questions. When traffic is available but conversion is low, the page, offer or incoming audience are possible places to look. Reviewing sales and feedback alongside ad costs helps put a spending decision in context. The [Commerce Analytics Playground](/lab/commerce/) illustrates those trade-offs with sample inputs.
 
-Product screenshots, brand identifiers, and operational dashboards remain outside this public case study.
+## Results and evidence
 
+The deliverables recorded in my CV are a registered brand and a live Amazon store. The CV also records selected figures of **ACoS below 30%** and **TACoS up to 21%** from my own operating records. They relate to the venture that began in January 2025. The underlying reporting dates and attribution window are unspecified, so the figures cannot establish a baseline, optimisation change or profit.
 
-## Different stages, different decisions
+ACoS is ad spend divided by ad-attributed sales. TACoS is ad spend divided by total sales, including organic sales. Attribution and the reporting window affect both interpretations. [Amazon Ads guide to ACoS](https://advertising.amazon.com/en-gb/library/guides/acos-advertising-cost-of-sales).
 
-The work can be read as a sequence of distinct commitments. Market research and product selection concern what to offer and where to compete. Brand building and trademark registration concern the identity around that offer. The store launch turns those choices into an operating presence on Amazon. Continuing analysis then asks what is happening once the store is live. Each stage creates different information to work with.
+## Reflection
 
-These are recorded parts of an independent venture, rather than a demonstration store built for this portfolio. The case does not disclose product identifiers, supplier details or account screens. A typographic view of the workstreams gives visitors an overview of the venture.
+I would document the reporting window alongside every ratio and keep decisions about advertising, conversion and fulfilment visible as separate work. That would make it easier to revisit what led to a change.
 
-## Content and operations belong in the same picture
-
-Promotional content and a store page are visible expressions of a business. Their usefulness also depends on the less visible operating work around the offer. My experience includes product selection, store entry, monitoring performance and analysing feedback. In the marketing and shipping assistant role, advertising content and data sat alongside shipping and fulfilment responsibilities. That role and the independent founder role overlapped in 2025; the timeline keeps their responsibilities separate.
-
-This makes execution a useful theme for the case. A compelling description, an available product and a fulfilled order are related concerns, but improving one does not automatically prove that the others improved. The portfolio therefore describes the tasks and documented measures separately instead of collapsing them into a broad claim of commercial success.
-
-## Reading a number with its boundary
-
-The ACoS and TACoS figures above come from the supplied CV. They are selected operating figures, not a full financial statement or a newly audited result. Amazon defines ACoS as advertising spend divided by advertising revenue. Its own guide also notes that an appropriate level depends on business context. A ratio should be read with the period, attribution and costs that give it meaning. [Amazon Ads: understanding ACoS](https://advertising.amazon.com/en-gb/library/guides/acos-advertising-cost-of-sales).
-
-The next question is what kinds of information the work required: sales volume, traffic, conversion, advertising and feedback. Understanding the relationship between those observations is a different task from displaying a single attractive percentage.
-
-## An operating question for the writing room
-
-The accompanying new essay considers how an operator might choose the next task after launch. It uses a clearly hypothetical example to distinguish an observation, an interpretation and a proposed change. The example examines the structure of a decision rather than reporting a new commercial result.
-
-This case also connects with programme operations. An admissions record and a store observation are very different objects, but both become more useful when their status and context are clear. The shared interest is disciplined execution: knowing what has happened, what remains uncertain and which next action the available information can support.
-
-<nav class="related-reading" aria-label="Related reading"><a href="/writing/execution-and-commerce/">Read the execution draft</a><a href="/experience/">See the work timeline</a><a href="/projects/hku-academy/">Explore programme operations</a></nav>
+<nav class="related-reading" aria-label="Related reading"><a href="/lab/commerce/">Try the commerce simulator ›</a><a href="/experience/#independent-commerce">Experience entry ›</a><a href="/projects/hku-academy/">See my programme operations case ›</a></nav>

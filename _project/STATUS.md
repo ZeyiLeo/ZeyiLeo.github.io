@@ -1,16 +1,22 @@
 # Project status
 
+## 2026-12-23 — Portfolio 2.0 case studies, timeline and Journal
+
+Seven cases now foreground the problem, Leo’s contribution, decisions, evidence and reflection. Experience adds compact summaries and Research/Leadership filters. About connects creative roots to the work. Journal separates the dated publication, photography and previously released review drafts. The drafts retain their URLs with noindex and sitemap exclusion. CV shows its public revision date and offers a direct PDF link in the full reader.
+
+Chrome desktop and touch emulation from 320 to 1348 px covered the revised pages and the photography swipe interaction. The build and 32-page checker passed. The public CV PDF matches the approved 265,979-byte, one-page original. No film project or new verified business data was available for inclusion. Final production release is pending Pages verification.
+
 ## 2026-12-23 — The Lab
 
 The homepage and navigation link to four Lab pages. SHIKE demonstrates a synthetic Today view with editing and completion, and describes an Apple Calendar concept. The commerce simulator calculates six metrics and charts spend alongside ad and organic revenue. The Shenzhen–Hong Kong research note links to dated public sources. Creative Technology begins with the published LEO interaction.
 
-Local Chrome checks at 320, 390, 768 and 1348 px covered the demos, mobile navigation, zero-revenue and invalid inputs, and original CV preview and byte-identical downloads at 390 and 1348 px. The build and 32-page checks passed. Pages publication for this batch is pending.
+Local Chrome checks at 320, 390, 768 and 1348 px covered the demos, mobile navigation, zero-revenue and invalid inputs, and original CV preview and byte-identical downloads at 390 and 1348 px. The build and 32-page checks passed. Source `dacdb16` passed the [production build](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51108390641) and [Pages deployment](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51108451442). Online checks confirmed the demos and original PDF on desktop and mobile emulation.
 
 ## 2026-12-23 — Portfolio 2.0 recruitment and photography release
 
 The first release adds first-screen shortcuts to Selected Work, CV and Contact, three career directions, and four immediately visible case summaries. The portfolio retains the LEO opening and connection explorer. A deliberate replay is still available; regular first visits use a browser-level seen flag. Photography now gives the currently selected image an explicit grid track and a stable full-frame preview, with keyboard, swipe and lightbox controls.
 
-Chrome confirmed the image at 1348, 768, 390 and 320 px, including filters, previous/next navigation, lightbox Escape and focus return. The production Jekyll build and 27-page checks passed. Current public CV is the owner-approved 265,979-byte file from `86991f7`, SHA-256 `e00f324d096ac76353b967abf019e070874bc5a781400fa83a3ee87c058910c1`. The local build preserves it byte for byte. Source `f8c3d32` passed the [production workflow](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51106973833). The live homepage and photography interactions matched local checks across the four viewport widths.
+Chrome confirmed the image at 1348, 768, 390 and 320 px, including filters, previous/next navigation, lightbox Escape and focus return. The production Jekyll build and 27-page checks passed. Current public CV is the owner-approved 265,979-byte file from `86991f7`, SHA-256 `e00f324d096ac76353b967abf019e070874bc5a781400fa83a3ee87c058910c1`. The local build preserves it byte for byte. Source `f8c3d32` passed the [production workflow](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51106973833). The [Pages deployment](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51107050516) succeeded. The live homepage and photography interactions matched local checks across the four viewport widths.
 
 ## 2026-11-13 — Cinematic homepage intro
 

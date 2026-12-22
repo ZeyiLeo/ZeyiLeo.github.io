@@ -60,8 +60,8 @@
 .commerce-bar { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; margin-bottom: 11px; font-size: .875rem; }
 .commerce-track { grid-column: 1 / -1; height: 9px; background: #dedee2; border-radius: 6px; overflow: hidden; }
 .commerce-track > span { display: block; height: 100%; width: var(--portion); background: #0066cc; }
-[data-bar="organic"] { background: #4b6376 !important; }
-[data-bar="spend"] { background: #925029 !important; }
+.commerce-track [data-bar="organic"] { background: #4b6376; }
+.commerce-track [data-bar="spend"] { background: #925029; }
 .commerce-status { min-height: 3em; margin-top: 16px; font-size: .875rem; }
 .lab-notes { max-width: 76ch; margin: 0 auto 50px; color: var(--ink); line-height: 1.65; }
 .lab-notes h3 { margin: 20px 0 6px; }

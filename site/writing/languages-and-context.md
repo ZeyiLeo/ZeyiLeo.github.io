@@ -1,5 +1,6 @@
 ---
 layout: reading
+noindex: true
 title: What travels between languages
 topic: Literature & public expression
 permalink: /writing/languages-and-context/

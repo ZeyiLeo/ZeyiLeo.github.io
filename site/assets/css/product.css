@@ -28,3 +28,23 @@ html{scrollbar-gutter:stable}body.nav-open{overflow:hidden}.site-header{z-index:
   .js .menu-toggle:not([hidden]) { margin-left: 0; }
   .site-header nav.is-open { padding-bottom: max(30px, env(safe-area-inset-bottom)); }
 }
+
+.timeline-compact { row-gap: 8px; }
+.timeline-compact .timeline-entry { min-width: 0; }
+.timeline-compact .timeline-summary { font-size: 1rem; margin-top: 10px; }
+.timeline-compact .timeline-actions { display: grid; align-items: start; justify-items: start; }
+.timeline-compact .timeline-actions > a { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; }
+.timeline-compact details { width: 100%; }
+.timeline-compact details summary { display: flex; align-items: center; width: fit-content; font-size: .9375rem; font-weight: 600; }
+.timeline-compact details summary::after { line-height: 44px; }
+.timeline-compact details ul, .timeline-compact details > .entry-notes { margin-top: 8px; }
+.journal-index-heading { margin-bottom: 15px; font-size: 1.5rem; }
+.writing-item h3 { line-height: 1.1; font-size: clamp(1.75rem, 4vw, 2.5rem); }
+.journal-drafts { border-block: 1px solid var(--line); margin: 20px 0 65px; }
+.journal-drafts summary { min-height: 44px; padding: 14px 0; cursor: pointer; font-weight: 600; }
+.journal-drafts h3 { font-size: clamp(1.45rem, 3vw, 2rem); }
+.case-body .prose img { max-height: 70vh; object-fit: contain; }
+@media (max-width: 500px) {
+  .case-page .project-nav > div > a[href="#my-contribution"] { display: flex; font-size: .875rem; }
+  .case-page .project-nav > div > .button { display: none; }
+}

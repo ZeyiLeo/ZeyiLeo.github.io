@@ -4,6 +4,8 @@ async function initializePdfReader() {
   const pages = reader.querySelector('[data-pdf-pages]');
   const scroller = reader.querySelector('.pdf-scroll');
   const zoomLabel = reader.querySelector('[data-zoom-label]');
+  const openLabel = reader.hasAttribute('data-fullscreen') ? 'Open PDF' : 'Download CV';
+  const fallback = `Unable to preview the PDF here. Use ${openLabel} above.`;
   let pdf, zoom = 1, rendering = false, rerender = false;
   const controls = [...reader.querySelectorAll('button')];
   const normalizeZoom = value => Math.max(.65, Math.min(reader.hasAttribute('data-fullscreen') && innerWidth < 768 ? 4 : 2.5, value));
@@ -34,7 +36,7 @@ async function initializePdfReader() {
       status.textContent = `${pdf.numPages} page · Original PDF`;
       reader.dataset.rendered = 'true';
     } catch (error) {
-      status.textContent = 'Unable to display the PDF here. Use Open original PDF above.';
+      status.textContent = fallback;
       reader.dataset.rendered = 'error';
     } finally {
       rendering = false; controls.forEach(b => b.disabled = false);
@@ -63,7 +65,7 @@ async function initializePdfReader() {
   } catch (error) {
     reader.setAttribute('aria-busy', 'false');
     reader.dataset.rendered = 'error';
-    status.textContent = 'Unable to display the PDF here. Use Open original PDF above.';
+    status.textContent = fallback;
   }
 }
 
