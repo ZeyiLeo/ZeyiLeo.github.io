@@ -21,3 +21,10 @@ html{scrollbar-gutter:stable}body.nav-open{overflow:hidden}.site-header{z-index:
 .lightbox-steps { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
 .lightbox-steps button { width: 44px; height: 44px; border-radius: 50%; background: #e8e8ed; font-size: 24px; }
 .lightbox-steps span { font-size: 14px; color: var(--muted); }
+
+.nav-mobile-cv { display: none; }
+@media (max-width: 767px) {
+  .js .nav-mobile-cv { display: grid; place-items: center; min-width: 44px; min-height: 44px; margin-left: auto; position: relative; z-index: 3; }
+  .js .menu-toggle:not([hidden]) { margin-left: 0; }
+  .site-header nav.is-open { padding-bottom: max(30px, env(safe-area-inset-bottom)); }
+}

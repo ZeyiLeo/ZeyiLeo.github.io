@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+  
+  <title>Commerce Analytics Playground · Zeyi Li</title>
+  <meta name="description" content="Model ad spend, attributed sales, ACoS and TACoS with adjustable synthetic e-commerce data.">
+  <meta name="theme-color" content="#ffffff">
+  
+  <link rel="canonical" href="https://zeyileo.github.io/lab/commerce/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Commerce Analytics Playground · HKUMed Bachelor ’29">
+  <meta property="og:description" content="Model ad spend, attributed sales, ACoS and TACoS with adjustable synthetic e-commerce data.">
+  <meta property="og:url" content="https://zeyileo.github.io/lab/commerce/">
+  <meta property="og:image" content="https://zeyileo.github.io/assets/img/speaking-1280.webp">
+  <meta property="og:image:alt" content="Zeyi Li speaking at a literary event">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/identity.css?v=1797956560">
+  <script src="/assets/js/navigation.js?v=1797956560" defer></script>
+  <script src="/assets/js/identity.js?v=1797956560" defer></script>
+  <script src="/assets/js/explore.js?v=1797956560" defer></script>
+  
+  <link rel="stylesheet" href="/assets/css/product.css?v=1797956560">
+  <link rel="stylesheet" href="/assets/css/lab.css?v=1797956560">
+  <script defer src="/assets/js/commerce.js?v=1797956560"></script>
+  
+</head>
+<body class=" ">
+  
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="global-header">
+  
+  <div class="nav-content">
+    <a class="wordmark" href="/" aria-label="Zeyi Li home">
+  <svg class="wordmark-art" width="56" height="24" viewBox="0 0 56 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <path class="wordmark-stem" d="M2 4h3v16.5H2z"/>
+    <path class="wordmark-foot" d="M4.5 17.7H16v2.8H4.5z"/>
+    <svg x="20" width="15" height="24" viewBox="0 0 15 24" overflow="hidden">
+      <path class="wordmark-e" d="M1 4h12.4v2.8H4v3.9h8.1v2.7H4v4.3h9.6v2.8H1z"/>
+    </svg>
+    <path class="wordmark-o" fill-rule="evenodd" d="M46 3.7a8.55 8.55 0 1 1 0 17.1 8.55 8.55 0 0 1 0-17.1Zm0 2.85a5.7 5.7 0 1 0 0 11.4 5.7 5.7 0 0 0 0-11.4Z"/>
+  </svg>
+</a>
+
+    <nav id="navigation" aria-label="Main navigation">
+      
+      
+      <div class="nav-item">
+        <a data-nav-fallback href="/projects/">Work</a>
+        <button type="button" class="nav-trigger" data-nav-trigger="work" aria-expanded="false" aria-controls="nav-panel-work" hidden>Work<span aria-hidden="true">⌄</span></button>
+      </div>
+      
+      
+      
+      <a href="/experience/">Experience</a>
+      
+      
+      
+      <a href="/lab/">The Lab</a>
+      
+      
+      
+      <div class="nav-item">
+        <a data-nav-fallback href="/writing/">Journal</a>
+        <button type="button" class="nav-trigger" data-nav-trigger="journal" aria-expanded="false" aria-controls="nav-panel-journal" hidden>Journal<span aria-hidden="true">⌄</span></button>
+      </div>
+      
+      
+      
+      <div class="nav-item">
+        <a data-nav-fallback href="/about/">About</a>
+        <button type="button" class="nav-trigger" data-nav-trigger="about" aria-expanded="false" aria-controls="nav-panel-about" hidden>About<span aria-hidden="true">⌄</span></button>
+      </div>
+      
+      
+      
+      <a href="/cv/">CV</a>
+      
+      
+      
+      <a href="/contact/">Contact</a>
+      
+      
+      <a href="https://hku-course-planner.leo070310.workers.dev/" aria-label="拾课，私人课程计划">拾课</a>
+    </nav>
+    <a class="nav-mobile-cv" href="/cv/">CV</a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu" hidden><span></span><span></span></button>
+  </div>
+  <div class="mega-shell" hidden>
+    <div class="mega-toolbar"><button type="button" data-nav-back>‹ Back</button><button type="button" data-nav-close aria-label="Close navigation panel">Close ×</button></div>
+    
+    <div class="mega-panel" id="nav-panel-work" data-nav-panel="work" role="region" aria-label="Explore Work" hidden>
+      <div class="mega-inner">
+        
+        <div class="mega-group mega-primary" style="--group:0">
+          <p>Selected projects</p>
+          <a href="/projects/orbis-glaucoma/">Orbis: eye-health outreach</a><a href="/projects/ecommerce-brand/">Cross-border e-commerce</a><a href="/projects/hku-academy/">HKU Academy programme operations</a>
+        </div>
+        
+        <div class="mega-group " style="--group:1">
+          <p>More projects</p>
+          <a href="/projects/public-speaking/">Public speaking</a><a href="/projects/u21-ipe/">U21 health sciences</a><a href="/projects/nursing-forum/">Nursing Forum</a><a href="/projects/digital-system/">This digital platform</a>
+        </div>
+        
+        <div class="mega-group " style="--group:2">
+          <p>Find your route</p>
+          <a href="/projects/">Browse all seven projects</a><a href="/experience/">Explore the timeline</a><a href="/photography/">See the project photographs</a>
+        </div>
+        
+      </div>
+    </div>
+    
+    <div class="mega-panel" id="nav-panel-journal" data-nav-panel="journal" role="region" aria-label="Explore Journal" hidden>
+      <div class="mega-inner">
+        
+        <div class="mega-group mega-primary" style="--group:0">
+          <p>Words and images</p>
+          <a href="/writing/">Journal</a><a href="/photography/">Photography</a><a href="/photography/#journal-stories">Visual Story Browser</a>
+        </div>
+        
+        <div class="mega-group " style="--group:1">
+          <p>Personal perspectives</p>
+          <a href="/about/#creative-roots">Creative roots</a><a href="/lab/creative/">Creative Technology</a>
+        </div>
+        
+      </div>
+    </div>
+    
+    <div class="mega-panel" id="nav-panel-about" data-nav-panel="about" role="region" aria-label="Explore About" hidden>
+      <div class="mega-inner">
+        
+        <div class="mega-group mega-primary" style="--group:0">
+          <p>Meet Leo</p>
+          <a href="/about/">Personal story</a><a href="/experience/">Experience</a><a href="/cv/">Original CV</a>
+        </div>
+        
+        <div class="mega-group " style="--group:1">
+          <p>Work in context</p>
+          <a href="/projects/hku-academy/">HKU programme operations</a><a href="/projects/u21-ipe/">International collaboration</a><a href="/projects/public-speaking/">Public speaking</a>
+        </div>
+        
+        <div class="mega-group " style="--group:2">
+          <p>Personal perspectives</p>
+          <a href="/about/#creative-roots">Creative roots</a><a href="/about/#questions">Questions I’m exploring</a><a href="/contact/">Get in touch</a>
+        </div>
+        
+      </div>
+    </div>
+    
+  </div>
+</header><div class="nav-backdrop" hidden aria-hidden="true"></div>
+
+  <main id="main" class="wrap" tabindex="-1">
+<article class="experiment">
+  <header class="page-intro">
+    <p><a class="text-link" href="/lab/">‹ The Lab</a></p>
+    <h1>Commerce Analytics Playground</h1>
+    <p class="intro-text">What happens to ad efficiency when you change the price of a click or the chance of an order?</p>
+    <p class="experiment-meta">Prototype · <time datetime="2026-12-23">23 December 2026</time></p>
+  </header>
+  <section class="lab-prototype" aria-labelledby="commerce-scenario" data-commerce>
+  <h2 id="commerce-scenario">Build a scenario</h2>
+  <p id="commerce-note">Synthetic inputs and modelled results in USD. This is an educational model for comparing scenarios.</p>
+  <noscript><p>JavaScript is required to update the scenario. The starting values and formulas remain available below.</p></noscript>
+  <div class="commerce-workspace">
+    <form data-commerce-inputs aria-describedby="commerce-note">
+      <div class="commerce-inputs">
+        <label>Impressions <input name="impressions" type="number" inputmode="numeric" min="0" max="1000000000" step="1" required value="20000"></label>
+        <label>Click-through rate (CTR, %) <input name="ctr" type="number" inputmode="decimal" min="0" max="100" step="any" required value="2.5"></label>
+        <label>Cost per click (CPC, USD) <input name="cpc" type="number" inputmode="decimal" min="0" max="1000000" step="any" required value="0.85"></label>
+        <label>Conversion rate (%) <input name="conversion" type="number" inputmode="decimal" min="0" max="100" step="any" required value="8"></label>
+        <label>Average order value (USD) <input name="orderValue" type="number" inputmode="decimal" min="0" max="1000000" step="any" required value="32"></label>
+        <label>Organic revenue (USD) <input name="organic" type="number" inputmode="decimal" min="0" max="1000000000" step="any" required value="900"></label>
+      </div>
+      <button type="reset" class="button button-outline">Reset example</button>
+    </form>
+    <div>
+      <h3>Estimated results</h3>
+      <dl class="commerce-results">
+        <div><dt>Clicks</dt><dd data-result="clicks">500</dd></div>
+        <div><dt>Ad spend</dt><dd data-result="spend">$425.00</dd></div>
+        <div><dt>Estimated orders</dt><dd data-result="orders">40</dd></div>
+        <div><dt>Advertising revenue</dt><dd data-result="adRevenue">$1,280.00</dd></div>
+        <div><dt>ACoS</dt><dd data-result="acos">33.2%</dd></div>
+        <div><dt>TACoS</dt><dd data-result="tacos">19.5%</dd></div>
+      </dl>
+      <div class="commerce-chart" aria-label="Revenue and spending comparison">
+        <div class="commerce-bar">
+          <span>Ad revenue</span><span data-amount="adRevenue">$1,280.00</span>
+          <span class="commerce-track" aria-hidden="true"><span data-bar="adRevenue" style="--portion:100%"></span></span>
+        </div>
+        <div class="commerce-bar">
+          <span>Organic revenue</span><span data-amount="organic">$900.00</span>
+          <span class="commerce-track" aria-hidden="true"><span data-bar="organic" style="--portion:70.3125%"></span></span>
+        </div>
+        <div class="commerce-bar">
+          <span>Ad spend</span><span data-amount="spend">$425.00</span>
+          <span class="commerce-track" aria-hidden="true"><span data-bar="spend" style="--portion:33.203125%"></span></span>
+        </div>
+      </div>
+      <p class="commerce-status" data-commerce-status role="status"></p>
+    </div>
+  </div>
+</section>
+<section class="lab-notes" aria-labelledby="commerce-formulas">
+  <h2 id="commerce-formulas">How the model works</h2>
+  <dl class="formula-list">
+    <dt>Clicks</dt><dd>Impressions × CTR</dd>
+    <dt>Ad spend</dt><dd>Clicks × CPC</dd>
+    <dt>Estimated orders</dt><dd>Clicks × conversion rate</dd>
+    <dt>Advertising revenue</dt><dd>Estimated orders × average order value</dd>
+    <dt>ACoS</dt><dd>Ad spend ÷ advertising revenue</dd>
+    <dt>TACoS</dt><dd>Ad spend ÷ (advertising revenue + organic revenue)</dd>
+  </dl>
+  <p>Rates are converted from percentage inputs. Calculations use unrounded estimates. A ratio with zero revenue is shown as undefined.</p>
+  <dl>
+    <dt>Question</dt><dd>Which advertising inputs change spending, attributed revenue and the two cost ratios?</dd>
+    <dt>Hypothesis</dt><dd>Varying one input at a time makes the relationship between the inputs and the ratios easier to compare.</dd>
+    <dt>Prototype</dt><dd>Set six synthetic inputs and compare the estimated results and the three bars on a shared scale.</dd>
+    <dt>Result</dt><dd>At fixed conversion and order value, a higher cost per click increases spend while estimated ad revenue stays constant. Adding organic revenue lowers TACoS with ACoS unchanged.</dd>
+    <dt>Limitations</dt><dd>The model assumes fixed input rates. It leaves out product costs, fees, returns, profit and attribution windows.</dd>
+    <dt>Next step</dt><dd>Compare two scenarios side by side to make one-variable changes easier to read.</dd>
+  </dl>
+  <p><a class="text-link" href="/projects/ecommerce-brand/">Read the e-commerce case ›</a></p>
+</section>
+
+  <nav class="related-reading" aria-label="More experiments"><a href="/lab/">Browse The Lab ›</a></nav>
+</article>
+</main>
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p class="footer-identity">Zeyi Li / Z.Y. Lee / Leo<br>HKUMed Bachelor ’29</p>
+      <div class="footer-directory"><div><h2>Explore</h2><a href="/about/">About</a><a href="/projects/">Selected work</a><a href="/experience/">Experience</a></div><div><h2>Discover</h2><a href="/photography/">Photography</a><a href="/writing/">Journal</a><a href="/lab/">The Lab</a><a href="/cv/">Original CV</a></div><div><h2>Connect</h2><a href="https://github.com/ZeyiLeo">GitHub</a><a href="https://www.linkedin.com/in/zeyi-li-1324b83a0/">LinkedIn</a><a href="https://instagram.com/macleoos">Instagram</a><a href="mailto:zeyileo@connect.hku.hk">Email</a></div></div>
+      <p class="footer-positioning">Healthcare × Communication × Business × Technology × Creative Work</p>
+      <div class="footer-bottom"><span>Copyright © 2026 Zeyi Li.</span><a href="/contact/">Contact</a><span>Hong Kong</span></div>
+    </div>
+  </footer>
+  <dialog class="lightbox" aria-labelledby="lightbox-title"><div class="lightbox-bar"><p id="lightbox-title">Photograph</p><button type="button" autofocus class="lightbox-close" aria-label="Close photograph">Close</button></div><img class="lightbox-image" alt=""><p class="lightbox-caption"></p>
+    <div class="lightbox-steps" hidden>
+      <button type="button" data-photo-prev aria-label="Previous photograph">‹</button>
+      <span data-photo-count role="status"></span>
+      <button type="button" data-photo-next aria-label="Next photograph">›</button>
+    </div>
+  </dialog>
+</body>
+</html>
