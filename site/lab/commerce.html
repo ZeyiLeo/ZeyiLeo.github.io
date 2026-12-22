@@ -1,0 +1,75 @@
+---
+title: Commerce Analytics Playground
+layout: experiment
+permalink: /lab/commerce/
+description: "Model ad spend, attributed sales, ACoS and TACoS with adjustable synthetic e-commerce data."
+lab: true
+lab_script: commerce
+experiment: commerce
+updated: "2026-12-23"
+---
+<section class="lab-prototype" aria-labelledby="commerce-scenario" data-commerce>
+  <h2 id="commerce-scenario">Build a scenario</h2>
+  <p id="commerce-note">Synthetic inputs and modelled results in USD. This is an educational model for comparing scenarios.</p>
+  <noscript><p>JavaScript is required to update the scenario. The starting values and formulas remain available below.</p></noscript>
+  <div class="commerce-workspace">
+    <form data-commerce-inputs aria-describedby="commerce-note">
+      <div class="commerce-inputs">
+        <label>Impressions <input name="impressions" type="number" inputmode="numeric" min="0" max="1000000000" step="1" required value="20000"></label>
+        <label>Click-through rate (CTR, %) <input name="ctr" type="number" inputmode="decimal" min="0" max="100" step="any" required value="2.5"></label>
+        <label>Cost per click (CPC, USD) <input name="cpc" type="number" inputmode="decimal" min="0" max="1000000" step="any" required value="0.85"></label>
+        <label>Conversion rate (%) <input name="conversion" type="number" inputmode="decimal" min="0" max="100" step="any" required value="8"></label>
+        <label>Average order value (USD) <input name="orderValue" type="number" inputmode="decimal" min="0" max="1000000" step="any" required value="32"></label>
+        <label>Organic revenue (USD) <input name="organic" type="number" inputmode="decimal" min="0" max="1000000000" step="any" required value="900"></label>
+      </div>
+      <button type="reset" class="button button-outline">Reset example</button>
+    </form>
+    <div>
+      <h3>Estimated results</h3>
+      <dl class="commerce-results">
+        <div><dt>Clicks</dt><dd data-result="clicks">500</dd></div>
+        <div><dt>Ad spend</dt><dd data-result="spend">$425.00</dd></div>
+        <div><dt>Estimated orders</dt><dd data-result="orders">40</dd></div>
+        <div><dt>Advertising revenue</dt><dd data-result="adRevenue">$1,280.00</dd></div>
+        <div><dt>ACoS</dt><dd data-result="acos">33.2%</dd></div>
+        <div><dt>TACoS</dt><dd data-result="tacos">19.5%</dd></div>
+      </dl>
+      <div class="commerce-chart" aria-label="Revenue and spending comparison">
+        <div class="commerce-bar">
+          <span>Ad revenue</span><span data-amount="adRevenue">$1,280.00</span>
+          <span class="commerce-track" aria-hidden="true"><span data-bar="adRevenue" style="--portion:100%"></span></span>
+        </div>
+        <div class="commerce-bar">
+          <span>Organic revenue</span><span data-amount="organic">$900.00</span>
+          <span class="commerce-track" aria-hidden="true"><span data-bar="organic" style="--portion:70.3125%"></span></span>
+        </div>
+        <div class="commerce-bar">
+          <span>Ad spend</span><span data-amount="spend">$425.00</span>
+          <span class="commerce-track" aria-hidden="true"><span data-bar="spend" style="--portion:33.203125%"></span></span>
+        </div>
+      </div>
+      <p class="commerce-status" data-commerce-status role="status"></p>
+    </div>
+  </div>
+</section>
+<section class="lab-notes" aria-labelledby="commerce-formulas">
+  <h2 id="commerce-formulas">How the model works</h2>
+  <dl class="formula-list">
+    <dt>Clicks</dt><dd>Impressions × CTR</dd>
+    <dt>Ad spend</dt><dd>Clicks × CPC</dd>
+    <dt>Estimated orders</dt><dd>Clicks × conversion rate</dd>
+    <dt>Advertising revenue</dt><dd>Estimated orders × average order value</dd>
+    <dt>ACoS</dt><dd>Ad spend ÷ advertising revenue</dd>
+    <dt>TACoS</dt><dd>Ad spend ÷ (advertising revenue + organic revenue)</dd>
+  </dl>
+  <p>Rates are converted from percentage inputs. Calculations use unrounded estimates. A ratio with zero revenue is shown as undefined.</p>
+  <dl>
+    <dt>Question</dt><dd>Which advertising inputs change spending, attributed revenue and the two cost ratios?</dd>
+    <dt>Hypothesis</dt><dd>Varying one input at a time makes the relationship between the inputs and the ratios easier to compare.</dd>
+    <dt>Prototype</dt><dd>Set six synthetic inputs and compare the estimated results and the three bars on a shared scale.</dd>
+    <dt>Result</dt><dd>At fixed conversion and order value, a higher cost per click increases spend while estimated ad revenue stays constant. Adding organic revenue lowers TACoS with ACoS unchanged.</dd>
+    <dt>Limitations</dt><dd>The model assumes fixed input rates. It leaves out product costs, fees, returns, profit and attribution windows.</dd>
+    <dt>Next step</dt><dd>Compare two scenarios side by side to make one-variable changes easier to read.</dd>
+  </dl>
+  <p><a class="text-link" href="{{ '/projects/ecommerce-brand/' | relative_url }}">Read the e-commerce case ›</a></p>
+</section>

@@ -1,0 +1,24 @@
+- id: shike
+  title: SHIKE · Course planner
+  url: /lab/shike/
+  status: Prototype
+  summary: "Can one Today view make scattered course deadlines easier to act on?"
+  action: Try the planner
+- id: commerce
+  title: Commerce Analytics Playground
+  url: /lab/commerce/
+  status: Prototype
+  summary: "What happens to ad efficiency when you change the price of a click or the chance of an order?"
+  action: Run a scenario
+- id: healthcare
+  title: Greater Bay Area Healthcare Intelligence
+  url: /lab/healthcare/
+  status: Exploring
+  summary: "Where can Hong Kong and Shenzhen service information be checked before a cross-boundary visit?"
+  action: Read the research notes
+- id: creative
+  title: Creative Technology
+  url: /lab/creative/
+  status: Published
+  summary: "A field note on a shipped web interaction, from the LEO monogram to this portfolio’s navigation."
+  action: Explore the interaction

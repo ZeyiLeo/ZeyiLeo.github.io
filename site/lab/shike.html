@@ -1,0 +1,61 @@
+---
+title: SHIKE course planner demo
+layout: experiment
+permalink: /lab/shike/
+description: "A synthetic, browser-only SHIKE demo for organising course deadlines and marking today’s work complete."
+lab: true
+lab_script: shike
+experiment: shike
+updated: "2026-12-23"
+---
+<section class="lab-prototype shike" aria-labelledby="shike-today" data-shike>
+  <div class="shike-heading">
+    <div><p class="experiment-meta">拾课 / SHIKE</p><h2 id="shike-today">Today</h2></div>
+    <p data-shike-date></p>
+  </div>
+  <p id="shike-sample-note">Fictional courses and deadlines. Changes in this demo last until reload. Use sample text.</p>
+  <noscript><p>The interactive planner needs JavaScript. A sample Today view contains a reading response for Design Studio and a data exercise for Quantitative Methods.</p></noscript>
+  <div class="shike-workspace" data-shike-workspace hidden>
+    <div class="shike-list">
+      <div class="shike-controls" role="group" aria-label="Show tasks">
+        <button type="button" data-task-view="today" aria-pressed="true">Today</button>
+        <button type="button" data-task-view="all" aria-pressed="false">All tasks</button>
+      </div>
+      <p data-shike-summary role="status"></p>
+      <ul data-shike-list></ul>
+    </div>
+    <form data-shike-form aria-describedby="shike-sample-note">
+      <h3 data-form-title>Add a sample task</h3>
+      <label>Task name <input name="title" type="text" maxlength="80" required placeholder="Read chapter 3" autocomplete="off"></label>
+      <label>Course <select name="course">
+        <option>Design Studio</option><option>Quantitative Methods</option><option>Film &amp; Society</option>
+      </select></label>
+      <label>Deadline <input name="due" type="date" required></label>
+      <label>Priority <select name="priority"><option>Normal</option><option>High</option><option>Low</option></select></label>
+      <div class="shike-controls">
+        <button class="button" type="submit" data-shike-submit>Add task</button>
+        <button class="text-link" type="button" data-shike-cancel hidden>Cancel edit</button>
+      </div>
+    </form>
+  </div>
+</section>
+<section class="lab-notes" aria-labelledby="planner-case">
+  <h2 id="planner-case">Why a course planner?</h2>
+  <dl>
+    <dt>Question</dt><dd>How can students turn scattered course announcements, changes to deadlines and unclear task status into a plan they can use today?</dd>
+    <dt>Hypothesis</dt><dd>One view that shows the course, deadline, priority and completion state makes it easier to decide what to do next.</dd>
+    <dt>Prototype</dt><dd>The separate SHIKE planner already supports task import and saving. The public prototype demonstrates Today, priority, task creation, editing and completion with fictional coursework.</dd>
+    <dt>Result</dt><dd>Try editing a deadline to see the task move in or out of Today. Completed tasks stay visible so you can see what you have finished.</dd>
+    <dt>Limitations</dt><dd>The browser prototype uses a fixed course list and relies on visitors to set deadlines. It does not establish that study outcomes improve.</dd>
+    <dt>Next step</dt><dd>Test whether a deadline change is easy to notice and understand when the same task appears in a calendar.</dd>
+  </dl>
+  <details class="lab-disclosure">
+    <summary>Apple Calendar sync concept</summary>
+    <ol>
+      <li>Review the course, deadline and time zone in SHIKE.</li>
+      <li>Choose which deadlines should appear in a dedicated Apple Calendar.</li>
+      <li>After a deadline moves, verify when the revised event appears and which system owns the date.</li>
+    </ol>
+    <p>This proposed flow is illustrated here. The demo does not request Apple access, create calendar events or connect to the live planner.</p>
+  </details>
+</section>

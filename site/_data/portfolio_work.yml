@@ -10,10 +10,10 @@ directions:
       - [Orbis Glaucoma, /projects/orbis-glaucoma/]
       - [U21 Health Sciences, /projects/u21-ipe/]
   - title: Digital & Creative
-    summary: Building this portfolio and carrying an interest in cinema, images and language into public-facing work.
+    summary: Building for the web, experimenting with planning tools, and making room for cinema, images and language.
     links:
+      - [SHIKE course planner demo, /lab/shike/]
       - [Digital identity, /projects/digital-system/]
-      - [Photography, /photography/]
 selected:
   - title: Cross-border e-commerce
     role: Founder

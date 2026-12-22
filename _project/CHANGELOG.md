@@ -3,6 +3,10 @@
 Record substantive updates newest first. Use dates in Asia/Hong_Kong.
 For each update, include the reason, affected files, validation results, and publication status.
 
+## 2026-12-23 — Launch The Lab
+
+Added two browser-only prototypes, a dated public-source research note on Shenzhen–Hong Kong healthcare navigation, and a creative field note about the LEO animation. Added a persistent CV link on mobile and integrated The Lab into the homepage and navigation. Both prototypes passed desktop and mobile-emulated checks, the original PDF download matched its approved hash, and the 32-page production build and checker passed. Batch prepared for normal Pages publication.
+
 ## 2026-12-23 — Portfolio 2.0 recruitment and photography
 
 Brought the CV, Contact and case links into the first screen and added three career directions and four scannable cases. Kept the approved portrait and LEO animation, with repeat visits going directly to the page. Fixed the Visual Story Browser grid sizing and extended filtered navigation, touch, and the photo dialog. Recorded the owner’s Run → Push → Deploy policy in AGENTS.md.

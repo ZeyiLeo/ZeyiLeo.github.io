@@ -1,10 +1,16 @@
 # Project status
 
+## 2026-12-23 — The Lab
+
+The homepage and navigation link to four Lab pages. SHIKE demonstrates a synthetic Today view with editing and completion, and describes an Apple Calendar concept. The commerce simulator calculates six metrics and charts spend alongside ad and organic revenue. The Shenzhen–Hong Kong research note links to dated public sources. Creative Technology begins with the published LEO interaction.
+
+Local Chrome checks at 320, 390, 768 and 1348 px covered the demos, mobile navigation, zero-revenue and invalid inputs, and original CV preview and byte-identical downloads at 390 and 1348 px. The build and 32-page checks passed. Pages publication for this batch is pending.
+
 ## 2026-12-23 — Portfolio 2.0 recruitment and photography release
 
 The first release adds first-screen shortcuts to Selected Work, CV and Contact, three career directions, and four immediately visible case summaries. The portfolio retains the LEO opening and connection explorer. A deliberate replay is still available; regular first visits use a browser-level seen flag. Photography now gives the currently selected image an explicit grid track and a stable full-frame preview, with keyboard, swipe and lightbox controls.
 
-Chrome confirmed the image at 1348, 768, 390 and 320 px, including filters, previous/next navigation, lightbox Escape and focus return. The production Jekyll build and 27-page checks passed. Current public CV is the owner-approved 265,979-byte file from `86991f7`, SHA-256 `e00f324d096ac76353b967abf019e070874bc5a781400fa83a3ee87c058910c1`. The local build preserves it byte for byte. Publication through the existing Pages workflow is pending live verification.
+Chrome confirmed the image at 1348, 768, 390 and 320 px, including filters, previous/next navigation, lightbox Escape and focus return. The production Jekyll build and 27-page checks passed. Current public CV is the owner-approved 265,979-byte file from `86991f7`, SHA-256 `e00f324d096ac76353b967abf019e070874bc5a781400fa83a3ee87c058910c1`. The local build preserves it byte for byte. Source `f8c3d32` passed the [production workflow](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51106973833). The live homepage and photography interactions matched local checks across the four viewport widths.
 
 ## 2026-11-13 — Cinematic homepage intro
 

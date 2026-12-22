@@ -1,0 +1,10 @@
+<div class="lab-list">
+  {% for experiment in include.experiments %}
+  <article>
+    <p class="portfolio-role">{{ experiment.status }}</p>
+    <h3><a href="{{ experiment.url | relative_url }}">{{ experiment.title | escape }}</a></h3>
+    <p>{{ experiment.summary | escape }}</p>
+    <a class="text-link" href="{{ experiment.url | relative_url }}">{{ experiment.action | escape }} <span aria-hidden="true">›</span></a>
+  </article>
+  {% endfor %}
+</div>
