@@ -41,7 +41,10 @@
  }
  triggers.forEach(button=>{
   button.hidden=false;button.previousElementSibling.hidden=true;
-  button.addEventListener('click',e=>active===button.dataset.navTrigger?closePanel(true):openPanel(button.dataset.navTrigger,e.detail===0?'keyboard':'click'));
+  button.addEventListener('click',e=>{
+   if(active===button.dataset.navTrigger&&mode!=='hover')closePanel(true);
+   else openPanel(button.dataset.navTrigger,e.detail===0?'keyboard':'click');
+  });
   button.addEventListener('keydown',e=>{if(e.key==='ArrowDown'){e.preventDefault();openPanel(button.dataset.navTrigger,'keyboard');}});
   button.addEventListener('pointerenter',e=>{clearTimeout(hoverTimer);if(e.pointerType==='mouse'&&!mobile.matches)hoverTimer=setTimeout(()=>openPanel(button.dataset.navTrigger,'hover'),130);});
   button.addEventListener('pointerleave',()=>clearTimeout(hoverTimer));
