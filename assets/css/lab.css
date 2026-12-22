@@ -56,7 +56,7 @@
 .commerce-workspace button { margin-top: 18px; }
 .commerce-results { margin-bottom: 20px; }
 .commerce-results dt { font-size: .875rem; color: var(--muted); }
-.commerce-results dd { font-weight: 650; font-size: 1.15rem; overflow-wrap: anywhere; }
+.commerce-results dd { margin: 0; font-weight: 650; font-size: 1.15rem; overflow-wrap: anywhere; }
 .commerce-bar { display: grid; grid-template-columns: 1fr auto; gap: 4px 8px; margin-bottom: 11px; font-size: .875rem; }
 .commerce-track { grid-column: 1 / -1; height: 9px; background: #dedee2; border-radius: 6px; overflow: hidden; }
 .commerce-track > span { display: block; height: 100%; width: var(--portion); background: #0066cc; }
@@ -68,6 +68,7 @@
 .lab-notes p, .lab-notes li, .lab-notes dd { margin-bottom: 10px; }
 .lab-notes dl { display: grid; grid-template-columns: minmax(8ch, 1fr) minmax(0, 4fr); gap: 10px 15px; margin: 18px 0 26px; }
 .lab-notes dt { font-weight: 650; }
+.lab-notes dd { margin-inline: 0; }
 .lab-notes ul, .lab-notes ol { padding-left: 20px; }
 .lab-notes a { color: var(--accent); text-underline-offset: 3px; text-decoration: underline; }
 .lab-disclosure { border-block: 1px solid var(--line); padding: 9px 0; }
