@@ -7,7 +7,7 @@ For each update, include the reason, affected files, validation results, and pub
 
 Refocused all seven cases around contribution, decisions and evidence. Clarified the scope of existing commerce metrics, with the original reporting window currently unspecified. Improved the timeline, About, Journal, link previews and photo delivery. Retained draft URLs with noindex, kept the approved CV binary, and added the public CV revision date and a direct open action in the full reader.
 
-The 32-page build and checker, JavaScript syntax, and desktop/mobile-emulated route and interaction checks passed. Prepared final Pages release, with live verification pending.
+The 32-page build and checker, JavaScript syntax, and desktop/mobile-emulated route and interaction checks passed. The editorial release passed the production and Pages workflows. Final home and Lab spacing passed desktop, mobile emulation and a five-page 200% Chromium zoom check.
 
 ## 2026-12-23 — Launch The Lab
 

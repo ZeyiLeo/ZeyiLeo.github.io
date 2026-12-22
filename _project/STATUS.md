@@ -4,7 +4,7 @@
 
 Seven cases now foreground the problem, Leo’s contribution, decisions, evidence and reflection. Experience adds compact summaries and Research/Leadership filters. About connects creative roots to the work. Journal separates the dated publication, photography and previously released review drafts. The drafts retain their URLs with noindex and sitemap exclusion. CV shows its public revision date and offers a direct PDF link in the full reader.
 
-Chrome desktop and touch emulation from 320 to 1348 px covered the revised pages and the photography swipe interaction. The build and 32-page checker passed. The public CV PDF matches the approved 265,979-byte, one-page original. No film project or new verified business data was available for inclusion. Final production release is pending Pages verification.
+Chrome desktop and touch emulation from 320 to 1348 px covered the revised pages and the photography swipe interaction. The build and 32-page checker passed. The public CV PDF matches the approved 265,979-byte, one-page original. No film project or new verified business data was available for inclusion. Source `bf58422` passed the [production build](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51110350814) and [Pages deployment](https://github.com/ZeyiLeo/ZeyiLeo.github.io/actions/runs/51110414418). Final spacing pass aligned the hero and improved presentation of calculator results, and passed Chromium 200% CSS zoom on five key routes. Live verification of the spacing pass is pending.
 
 ## 2026-12-23 — The Lab
 
