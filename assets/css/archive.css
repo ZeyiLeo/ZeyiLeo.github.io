@@ -1,0 +1,166 @@
+.case-cover a[data-lightbox] { height: 100% }
+.archive-tools:not([hidden]) {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 16px;
+  align-items: end;
+}
+.archive-tools label, .archive-status, .archive-row span, .continue-story span,
+.field-note header p:first-of-type, .note-photo figcaption {
+  font-size: 15px;
+  color: #515154;
+}
+.archive-tools input, .archive-tools select, .archive-tools button {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 5px;
+  padding: 8px 12px;
+  font: inherit;
+  font-size: 17px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.archive-tools button {
+  background: var(--bg);
+  color: var(--accent);
+  border-color: transparent;
+}
+.archive-tools select, .archive-tools button { cursor: pointer }
+.archive-tools :focus-visible, .archive-row:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.archive-status { margin: 26px 0 14px }
+.archive-list { margin-bottom: 56px }
+.archive-row:not([hidden]) {
+  display: grid;
+  grid-template-columns: 16% 1fr 25%;
+  gap: 4%;
+  align-items: center;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  text-align: left;
+}
+.archive-row time, .continue-story span { display: block; margin-bottom: 6px }
+.archive-row :is(h2,h3) { font-size: clamp(23px, 2.6vw, 36px); text-wrap: balance }
+.archive-row p { color: #515154; margin-top: 10px; max-width: 48ch }
+.archive-row img, .archive-row strong {
+  aspect-ratio: 2;
+  width: 100%;
+  object-fit: cover;
+  object-position: center 38%;
+  border-radius: 10px;
+}
+.archive-row strong {
+  display: grid;
+  place-items: center;
+  font-size: clamp(18px, 3vw, 44px);
+  letter-spacing: -.045em;
+  background: var(--surface);
+}
+.archive-row[href*="/cooking/"] strong { color: white; background: #171717 }
+.archive-row[href*="/tennis/"] strong { background: #064991; color: white; font-style: italic }
+.archive-row:hover :is(h2,h3), .continue-story a:hover strong { color: var(--accent) }
+.archive-feature { width: min(1080px, 100%); margin-inline: auto }
+.home .archive-feature { width: min(1080px, calc(100% - 40px)) }
+.archive-feature .portfolio-heading, .continue-story {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin-bottom: 24px;
+}
+.field-note header { padding: 48px 0; max-width: 900px; margin: auto }
+.field-note header p:first-of-type { margin: 26px 0 20px }
+.field-note h1 {
+  font-size: clamp(42px, 6.2vw, 88px);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.field-note header p:last-child {
+  font-size: clamp(21px, 2vw, 29px);
+  line-height: 1.3;
+  max-width: 42ch;
+  margin-top: 26px;
+  color: #515154;
+}
+.note-copy { font-size: clamp(18px, 1.6vw, 21px); line-height: 1.65; letter-spacing: -.012em }
+.note-copy > * { width: min(100%, 62ch); margin: 0 auto 1.25em }
+.note-copy h2 { font-size: clamp(30px, 3vw, 44px); width: min(100%, 680px); margin: 1.6em auto .6em }
+.note-copy blockquote {
+  width: min(100%, 900px);
+  padding: 6vw 0;
+  text-align: center;
+  background: var(--surface);
+  border-radius: 18px;
+  font-size: clamp(36px, 6vw, 82px);
+  line-height: 1.25;
+  font-weight: 600;
+}
+.rushes blockquote p { margin: auto }
+.cinema header {
+  text-align: center;
+  color: white;
+  background: #171717;
+  margin: 36px auto 64px;
+  padding: clamp(28px, 6vw, 86px) 6%;
+  max-width: none;
+}
+.cinema header p:last-child, .cinema header p:first-of-type { color: #e8e8ed; margin-inline: auto }
+.cinema header .text-link { color: #82c5ff }
+.cinema h1 { max-width: 18ch; margin-inline: auto }
+.table-note header { text-align: center }
+.table-note header p { margin-inline: auto }
+.tally .note-copy h2 { color: var(--accent); font-size: clamp(48px, 7vw, 92px); margin-top: .8em }
+.letter .note-copy > p:first-child, .baseline .note-copy > p:nth-last-child(1) {
+  font-size: 1.4em;
+  font-weight: 600;
+  max-width: 44ch;
+}
+.baseline header { border-bottom: 6px solid #064991; margin-bottom: 44px }
+.note-photo { margin: 40px 0; max-width: 440px }
+.note-photo a, .case-cover a { display: block; cursor: zoom-in }
+.note-photo img { width: 100%; margin: 0; max-height: 520px; object-fit: contain; object-position: left }
+.note-photo figcaption { margin-top: 12px; line-height: 1.45 }
+.continue-story { margin: 68px 0; border-top: 1px solid var(--line); padding-top: 26px }
+.continue-story a { padding-block: 10px; min-height: 44px }
+.continue-story a:last-child { margin-left: auto; max-width: 48%; text-align: right }
+.continue-story strong { display: block; font-size: 24px; line-height: 1.2 }
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox[open] { animation: open-photo .34s var(--ease) }
+  @keyframes open-photo { from { opacity: 0; transform: scale(.97) } }
+  .continue-story strong { transition: transform .25s var(--ease) }
+  .continue-story a:hover strong { transform: translateX(4px) }
+  @view-transition { navigation: auto }
+}
+@media (max-width: 767px) {
+  .archive-tools:not([hidden]) { grid-template-columns: repeat(2,minmax(0,1fr)) }
+  .archive-tools label:first-child, .archive-tools button { grid-column: 1/-1 }
+  .archive-row:not([hidden]) { grid-template-columns: 1fr auto; gap: 12px; padding: 22px 0 }
+  .archive-row div { grid-column: 1/-1 }
+  .archive-row img, .archive-row strong { grid-area: 1/2; width: 108px }
+  .archive-row p { font-size: 16px }
+  .archive-feature h2 { font-size: 34px }
+  .continue-story a:last-child { max-width: 100%; text-align: left; width: 100% }
+  .field-note header { padding: 26px 0 38px }
+  .cinema header { padding: 30px 16px 48px; margin: 14px 0 38px }
+}
+
+.field-note, [data-photo-sequence], .archive-row, .archive-feature, .continue-story {
+  overflow-wrap: anywhere;
+}
+[data-photo-sequence] .prose, .archive-row div { min-width: 0 }
+
+@media (min-width: 768px) {
+  .archive-tools:has(label[hidden]) { grid-template-columns: 2fr 1fr auto }
+}
+
+.archive-tools [hidden] { display: none }
+
+@media (max-width: 767px) {
+  [data-photo-sequence] .case-cover { margin-inline: 0 }
+}
