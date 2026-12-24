@@ -7,7 +7,7 @@ For each update, include the reason, affected files, validation results, and pub
 
 Life Archive indexes canonical stories by date and topic. Search, shareable filters, next-story links and touch photo navigation connect Journal to the original public speaking and forum URLs. The homepage retains recruitment shortcuts. Two public cases use four existing portfolio images. Additional personal essays and candidate photos await release clearance outside the repository.
 
-Production Jekyll and 33-page validation passed, including the CV digest. Chromium checks at 320, 375, 768, 812 landscape and 1360 px covered discovery, focus return, keyboard and touch photo controls, and reduced motion. Publication pending CI and live checks.
+Production Jekyll and 33-page validation passed, including the CV digest. Chromium checks at 320, 375, 768, 812 landscape and 1360 px covered discovery, focus return, keyboard and touch photo controls, and reduced motion. Source `860f0fb` passed the production workflow and Pages deployment. Live Chromium checks passed on Home, Journal, Life Archive and both case URLs at all five sizes. The current index has one year, so the year selector appears when another year is published.
 
 ## 2026-12-23 — Complete Portfolio 2.0 editorial and usability update
 
