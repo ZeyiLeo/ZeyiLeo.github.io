@@ -53,6 +53,9 @@
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/css/identity.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   <script src="{{ '/assets/js/navigation.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  {% if page.archive_date or page.home or page.url == '/archive/' or page.url == '/writing/' %}
+  <link rel="stylesheet" href="{{ '/assets/css/archive.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {% endif %}
   <script src="{{ '/assets/js/identity.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   <script src="{{ '/assets/js/explore.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
   {% if page.home %}<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}?v={{ site.time | date: '%s' }}"><script src="{{ '/assets/js/home.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}

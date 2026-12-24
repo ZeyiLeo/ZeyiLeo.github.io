@@ -43,7 +43,7 @@
       event.preventDefault();
       opener = link;
       const deck = link.closest('[data-journal-deck]');
-      const gallery = link.closest('.gallery');
+      const gallery = link.closest('.gallery, [data-photo-sequence]');
       if (deck) {
         const active = link.closest('[data-journal-story]');
         const topic = deck.parentElement.querySelector('[data-journal-filter][aria-pressed="true"]').dataset.journalFilter;
@@ -60,6 +60,18 @@
     close.addEventListener('click', () => dialog.close());
     dialog.querySelector('[data-photo-prev]').addEventListener('click', () => show(index - 1));
     dialog.querySelector('[data-photo-next]').addEventListener('click', () => show(index + 1));
+    let start;
+    image.addEventListener('touchstart', event => {
+      start = event.touches.length === 1 ? event.touches[0] : null;
+    }, { passive: true });
+    image.addEventListener('touchend', event => {
+      if (!start || links.length < 2 || event.touches.length) return;
+      const end = event.changedTouches[0];
+      const dx = end.clientX - start.clientX;
+      const dy = end.clientY - start.clientY;
+      start = null;
+      if (Math.abs(dx) > Math.max(48, Math.abs(dy) * 1.5)) show(index + (dx < 0 ? 1 : -1));
+    }, { passive: true });
     dialog.addEventListener('keydown', event => {
       if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
         event.preventDefault();

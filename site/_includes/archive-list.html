@@ -1,0 +1,30 @@
+{% assign entries = site.pages | concat: site.projects | where_exp: 'item', 'item.archive_date' %}
+{% if include.featured %}
+  {% assign entries = entries | where_exp: 'item', 'item.feature' | sort: 'feature' | slice: 0,3 %}
+{% else %}
+  {% assign entries = entries | sort: 'archive_date' | reverse %}
+  {% assign topics = entries | map: 'topic' | uniq | sort %}
+  {% capture stamps %}{% for item in entries %}{{ item.archive_date | slice: 0,4 }} {% endfor %}{% endcapture %}
+  {% assign years = stamps | split: ' ' | uniq %}
+  <form class="archive-tools" role="search" hidden>
+    <label>Search stories<input type="search" name="query" placeholder="Title, subject or phrase"></label>
+    <label {% if years.size < 2 %}hidden{% endif %}>Year<select name="year"><option value="">All years</option>
+      {% for year in years %}<option>{{ year }}</option>{% endfor %}
+    </select></label>
+    <label>Topic<select name="topic"><option value="">All topics</option>
+      {% for topic in topics %}<option>{{ topic }}</option>{% endfor %}
+    </select></label>
+    <button type="reset">Clear filters</button>
+  </form>
+  <p role="status" class="archive-status">Newest first</p>
+  <script defer src="{{ '/assets/js/archive.js' | relative_url }}"></script>
+{% endif %}
+<div class="archive-list">
+  {% for item in entries %}
+    <a class="archive-row" href="{{ item.url | relative_url }}" data-topic="{{ item.topic }}" data-year="{{ item.archive_date | slice: 0,4 }}"{% unless include.featured %} data-search="{{ item.content | strip_html | normalize_whitespace | escape }}"{% endunless %}>
+      <span><time datetime="{{ item.archive_date }}">{{ item.archive_date | date: "%d %b %Y" }}</time>{{ item.topic }}</span>
+      <div>{% if include.featured %}<h3>{{ item.title | escape }}</h3>{% else %}<h2>{{ item.title | escape }}</h2>{% endif %}<p>{{ item.description }}</p></div>
+      {% if item.image %}<img loading="lazy" src="/assets/img/{{ item.image }}-640.webp" alt="">{% else %}<strong lang="{{ item.language | default: 'en' }}">{{ item.motif }}</strong>{% endif %}
+    </a>
+  {% endfor %}
+</div>

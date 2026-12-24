@@ -3,6 +3,12 @@
 Record substantive updates newest first. Use dates in Asia/Hong_Kong.
 For each update, include the reason, affected files, validation results, and publication status.
 
+## 2026-12-24 — Life Archive and two first-person cases
+
+Life Archive indexes canonical stories by date and topic. Search, shareable filters, next-story links and touch photo navigation connect Journal to the original public speaking and forum URLs. The homepage retains recruitment shortcuts. Two public cases use four existing portfolio images. Additional personal essays and candidate photos await release clearance outside the repository.
+
+Production Jekyll and 33-page validation passed, including the CV digest. Chromium checks at 320, 375, 768, 812 landscape and 1360 px covered discovery, focus return, keyboard and touch photo controls, and reduced motion. Publication pending CI and live checks.
+
 ## 2026-12-23 — Complete Portfolio 2.0 editorial and usability update
 
 Refocused all seven cases around contribution, decisions and evidence. Clarified the scope of existing commerce metrics, with the original reporting window currently unspecified. Improved the timeline, About, Journal, link previews and photo delivery. Retained draft URLs with noindex, kept the approved CV binary, and added the public CV revision date and a direct open action in the full reader.

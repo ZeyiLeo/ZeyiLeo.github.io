@@ -1,0 +1,12 @@
+{% assign stories = site.pages | concat: site.projects | where_exp: 'item', 'item.archive_date' | sort: 'archive_date' %}
+{% for story in stories %}
+  {% if story.url == page.url %}
+    {% assign index = forloop.index | modulo: stories.size %}
+    {% assign following = stories[index] %}
+  {% endif %}
+{% endfor %}
+<nav class="continue-story" aria-label="Story navigation">
+  <a class="text-link" href="/archive/">Life Archive</a>
+  {% if page.related %}<a class="text-link" href="{{ page.related }}">{{ page.read_more }} ›</a>{% endif %}
+  <a href="{{ following.url }}"><span>Read next</span><strong>{{ following.title | escape }}</strong></a>
+</nav>

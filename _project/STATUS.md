@@ -1,5 +1,11 @@
 # Project status
 
+## 2026-12-24 — Life Archive and two first-person cases
+
+Life Archive indexes canonical stories by date and topic. Search, shareable filters, next-story links and touch photo navigation connect Journal to the original public speaking and forum URLs. The homepage retains recruitment shortcuts. Two public cases use four existing portfolio images. Additional personal essays and candidate photos await release clearance outside the repository.
+
+Production Jekyll and 33-page validation passed, including the CV digest. Chromium checks at 320, 375, 768, 812 landscape and 1360 px covered discovery, focus return, keyboard and touch photo controls, and reduced motion. Publication pending CI and live checks.
+
 ## 2026-12-23 — Portfolio 2.0 case studies, timeline and Journal
 
 Seven cases now foreground the problem, Leo’s contribution, decisions, evidence and reflection. Experience adds compact summaries and Research/Leadership filters. About connects creative roots to the work. Journal separates the dated publication, photography and previously released review drafts. The drafts retain their URLs with noindex and sitemap exclusion. CV shows its public revision date and offers a direct PDF link in the full reader.
